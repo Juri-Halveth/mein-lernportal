@@ -3,6 +3,7 @@
    ========================================================= */
 (function () {
   "use strict";
+  if (window.halvethOpeningAtlas) return;
 
   const THEME_KEY = "ls_theme";
   const C = window.CURRICULUM;

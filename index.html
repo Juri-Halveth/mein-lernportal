@@ -1,6 +1,16 @@
 <!doctype html>
 <html lang="de" data-theme="dark">
-<head><!-- HUB_LANGUAGES_START --><link rel="stylesheet" href="languages/hub-language.css"><script src="languages/catalog.js" defer></script><script src="languages/hub-language.js" defer></script><!-- HUB_LANGUAGES_END -->
+<head><script id="shared-learning-entry">
+(() => {
+  const language = new URLSearchParams(location.search);
+  const supported = ["de","en","ar","ru"].includes(language.get("lang"));
+  if (location.hash || (location.search && !(language.size === 1 && supported))) return;
+  const target = new URL("https://juri-halveth.github.io/lernstudio/gratis-lernen/", location.href);
+  if (supported) target.searchParams.set("lang", language.get("lang"));
+  window.halvethOpeningAtlas = true;
+  location.replace(target.href);
+})();
+</script><!-- HUB_LANGUAGES_START --><link rel="stylesheet" href="languages/hub-language.css"><script src="languages/catalog.js" defer></script><script src="languages/hub-language.js" defer></script><!-- HUB_LANGUAGES_END -->
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width,initial-scale=1">
   <title>Mein Lernportal – 702 Lektionen, frei für alle</title>
@@ -27,13 +37,13 @@
   <div class="portal-status" aria-label="Zugangsstatus"><span aria-hidden="true"></span> FREI · OHNE KONTO · OHNE WERBUNG</div>
   <nav class="learning-links" aria-label="Weitere Lernorte">
     <a href="big-bang/">✦ BASH BIG BANG — 702 Themenlektionen und 75 Bash-/Git-Labore</a>
-    <a href="https://juri-halveth.github.io/lernstudio/">Lernstudio ↗</a>
+    <a href="https://juri-halveth.github.io/lernstudio/gratis-lernen/">Gemeinsamer Lernatlas ↗</a>
   </nav>
   <div id="app" tabindex="-1"><p class="portal-loading">Dein Lernuniversum wird geladen <span aria-hidden="true">✦</span></p></div>
   <div class="netz-secondary">
     <a class="netz-entry" href="https://juri-halveth.github.io/universum/" aria-label="Mein Lernportal im HALVETH NETZ Starship Lab öffnen"><img src="HALVETH_NETZ_HERO.svg" alt="" width="1200" height="300"><span>MEIN LERNPORTAL IM NETZ<small>Starship Lab öffnen ↗</small></span></a>
   </div>
-  <noscript><main class="document-main"><p class="eyebrow">MEIN LERNPORTAL</p><h1>Wissen gehört allen.</h1><p>Alle Lernpfade sind kostenlos. Für die interaktiven Lektionen brauchst du JavaScript.</p><p><a href="about.html">So funktioniert das Portal</a></p></main></noscript>
+  <noscript><p><a href="https://juri-halveth.github.io/lernstudio/gratis-lernen/">Gratis lernen · Deutsch · English · العربية · Русский</a></p><main class="document-main"><p class="eyebrow">MEIN LERNPORTAL</p><h1>Wissen gehört allen.</h1><p>Alle Lernpfade sind kostenlos. Für die interaktiven Lektionen brauchst du JavaScript.</p><p><a href="about.html">So funktioniert das Portal</a></p></main></noscript>
   <footer class="site-footer"><span>Mein Lernportal · Wissen gehört allen.</span><nav aria-label="Weitere Informationen"><a href="./">Lernuniversum</a><a href="about.html">Über das Portal</a><a href="privacy.html">Privatsphäre</a><a href="https://github.com/Juri-Halveth/mein-lernportal">GitHub</a></nav></footer>
   <script src="curriculum.js?v=20260916"></script>
   <script src="learning-profile.js?v=20260916"></script>

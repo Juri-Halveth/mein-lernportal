@@ -31,6 +31,7 @@ function contentContract() {
 }
 
 function shellContract() {
+  require("./entry-routing.cjs");
   for (const file of ["index.html", "studio.html"]) {
     const html = read(file);
     assert.match(html, /id="app"/);
@@ -106,7 +107,7 @@ async function browserDomContract() {
   const virtualConsole = new VirtualConsole();
   virtualConsole.on("jsdomError", error => errors.push(error.message));
   try {
-    const dom = await JSDOM.fromURL(`${origin}/mein-lernportal/`, {
+    const dom = await JSDOM.fromURL(`${origin}/mein-lernportal/studio.html`, {
       runScripts:"dangerously", resources:loader, pretendToBeVisual:true, virtualConsole,
       beforeParse(window) { window.scrollTo = () => {}; window.structuredClone = structuredClone; }
     });

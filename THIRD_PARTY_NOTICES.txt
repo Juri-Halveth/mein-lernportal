@@ -1,0 +1,51 @@
+Lernstudio - third-party and separate-license notices
+Original notice baseline: 2026-09-08
+License-map clarification: 2026-10-24
+
+Original platform sources and published lesson content through commit
+48db86421040d47cc066953df53b61a23be7342e remain licensed under ISC;
+see LICENSE.txt. Distinguishable new original HALVETH contributions after that
+parent and files with their own notices are mapped separately in LICENSES.md.
+The historical ISC grant remains effective, including commercial use of that
+historical material. This clarification does not change existing license grants.
+
+Emoji are rendered by the visitor's operating system; no third-party emoji
+artwork is bundled.
+
+Existing ambient audio (optional music in the learning journey and thematic previews):
+- Music: "Elevate", Fupi, OpenGameArt, CC0.
+  https://opengameart.org/content/elevate-instrument-tracks
+- Forest birds: isaiah658, OpenGameArt, CC0.
+  https://opengameart.org/content/ambient-bird-sounds
+- Garden birds: syncopika, OpenGameArt, CC0.
+  https://opengameart.org/content/bird-chirping-sounds
+The existing web MP3 files are quieter/combined derivatives of these assets.
+The original project's dated source record is retained locally. CC0 reference:
+https://creativecommons.org/publicdomain/zero/1.0/
+
+Python runtime:
+Pyodide 0.26.2 is loaded on demand from jsDelivr, not bundled in this release.
+Pyodide uses MPL-2.0; its Python/WebAssembly distribution includes additional
+components with their own licenses. Sources and distribution notices:
+https://github.com/pyodide/pyodide/tree/0.26.2
+https://pyodide.org/en/0.26.2/
+
+Development tools are installed from package-lock.json and retain the licenses
+in their package distributions. They are not shipped into the browser.
+
+Interface icons: Lucide 1.49.0, ISC; bundled in lucide.min.js.
+The full notice (including inherited icon notices) is in lucide.LICENSE.txt.
+https://lucide.dev/license
+
+Interactive harbor renderer: Three.js 0.186.1, MIT.
+Official npm distribution, self-hosted modules under vendor/three/.
+License: vendor/three/LICENSE.txt. Distribution and file hashes: vendor/three/SOURCE.json.
+https://github.com/mrdoob/three.js
+The harbor meshes and scene composition are original procedural Lernstudio art.
+
+EVE research source, if included: SPDX MIT, as declared in its source.
+OpenZeppelin Contracts 4.9.6 is an MIT dependency of that separate prototype.
+No mainnet deployment, endorsement, token price or production audit is implied.
+
+The historical VERACHEL creator-persona files, Lumi-Pet artwork and private
+research archives are not part of the website or its source release.

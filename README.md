@@ -61,4 +61,4 @@ Das [Bash-/Git-Labor und weitere Experimente](EXPERIMENTS.md) haben eine eigene
 
 Rückmeldungen zu einer konkreten Lektion sind in den
 [Issues](https://github.com/Juri-Halveth/mein-lernportal/issues) willkommen.
-Zusammenarbeit: [juri@halveth.de](mailto:juri@halveth.de).
+Zusammenarbeit: [info@halveth.de](mailto:info@halveth.de).
